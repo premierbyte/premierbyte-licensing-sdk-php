@@ -1,0 +1,32 @@
+{
+    "name": "premierbyte/licensing-sdk-php",
+    "description": "Official PHP Licensing & Feature Management SDK for Premierbyte software products",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Premierbyte Platform Team",
+            "email": "engineering@premierbyte.ng"
+        }
+    ],
+    "require": {
+        "php": "^8.2",
+        "ext-curl": "*",
+        "ext-json": "*"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Premierbyte\\LicensingSdk\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Premierbyte\\LicensingSdk\\Tests\\": "tests/"
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
